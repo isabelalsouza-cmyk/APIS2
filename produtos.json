@@ -1,0 +1,21 @@
+[
+    {
+      "nome": "Batom Vermelho",
+      "preco": 29.90,
+      "imagem": "batom.jpg",
+      "descricao": "Batom matte com acabamento de longa duração."
+    },
+    {
+      "nome": "Base Matte ",
+      "preco": 59.90,
+      "imagem": "base.jpg",
+      "descricao": "Base líquida de alta cobertura com efeito matte natural."
+    },
+    {
+      "nome": "Paleta de Sombras",
+      "preco": 79.90,
+      "imagem": "sombra.jpg",
+      "descricao": "Paleta com 6 cores pigmentadas e versáteis para todos os estilos."
+    }
+  ]
+  
